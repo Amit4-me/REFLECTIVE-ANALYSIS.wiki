@@ -181,9 +181,7 @@ This distribution highlights a critical clinical reality: while DBS is not a uni
 
 
 
-*[INSERT FIGURE 1: Pie Chart - Clinical Response Distribution]*
-
-*Figure 1 Interpretation:* Strong response (30%) corresponds to the 4/7 responders in the pilot trial. Partial response (40%) represents patients with 10-24% PANSS reduction or improvement in specific symptom domains without meeting primary endpoint. Minimal response (30%) represents non-responders, potentially indicating alternative circuit pathology or suboptimal electrode placement.
+1 Interpretation:* Strong response (30%) corresponds to the 4/7 responders in the pilot trial. Partial response (40%) represents patients with 10-24% PANSS reduction or improvement in specific symptom domains without meeting primary endpoint. Minimal response (30%) represents non-responders, potentially indicating alternative circuit pathology or suboptimal electrode placement.
 
 
 
